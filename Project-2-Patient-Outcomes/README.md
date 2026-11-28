@@ -45,9 +45,9 @@ python patient_outcomes.py
 
 ##Key Takeaways
 
-✅ Hospitals with higher staffing efficiency have lower costs.
-✅ The model successfully predicts total drug costs based on staffing levels.
-✅ Feature importance analysis helps optimize hospital resource allocation.
+- Hospitals with higher staffing efficiency have lower costs.
+- The model successfully predicts total drug costs based on staffing levels.
+- Feature importance analysis helps optimize hospital resource allocation.
 
 
 

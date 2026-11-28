@@ -45,9 +45,9 @@ pip install pandas numpy matplotlib seaborn scikit-learn fuzzywuzzy openpyxl
 
 Key Takeaways
 
-✅ Hospitals with higher total revenue tend to have higher net revenue.
-✅ The model effectively predicts net revenue but can be improved with additional cost-related variables.
-✅ Correlation analysis helps identify which cost factors impact revenue the most.
+- Hospitals with higher total revenue tend to have higher net revenue.
+- The model effectively predicts net revenue but can be improved with additional cost-related variables.
+- Correlation analysis helps identify which cost factors impact revenue the most.
 
 
 

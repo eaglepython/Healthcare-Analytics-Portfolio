@@ -1,545 +1,115 @@
-
 <img width="1873" height="795" alt="image" src="https://github.com/user-attachments/assets/99b32209-9c27-45fd-bfc0-13b37ccdb6dc" />
 
-# 🏥 Healthcare Analytics Portfolio
-**Advanced Cardiovascular Analytics for Healthcare Management**
+# Healthcare Analytics Portfolio
+**Cardiovascular risk and heart failure readmission analytics, end to end**
 
 [![Python 3.8+](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/)
 [![Streamlit](https://img.shields.io/badge/Streamlit-1.25.0-red.svg)](https://streamlit.io/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
-## 👨‍💼 About the Author
-**Joseph Bidias** - Healthcare Analytics Leader  
-📧 rodabeck777@gmail.com | 📞 (214) 886-3785  
-🔗  💻 [GitHub](https://github.com/eaglepython)
+## Problem
+Healthcare teams sit on a lot of clinical and operational data, but turning it into something that actually guides a decision at the bedside or in the finance office is hard. Cardiovascular events and heart failure readmissions are costly and often preventable, yet the warning signs are scattered across labs, vitals, history, and billing records.
 
-## 🎯 Portfolio Objective
-This portfolio demonstrates advanced cardiovascular analytics expertise for healthcare management positions, specifically showcasing:
-- **Team Leadership** in analytics program development
-- **Clinical Decision Support** system implementation
-- **Financial Impact Analysis** and ROI optimization
-- **Population Health Management** strategies
-- **Predictive Modeling** for cardiovascular outcomes
+## Goal
+I wanted to show end-to-end healthcare analytics work: take a health dataset, clean and explore it, build and compare predictive models, and surface the results through dashboards a clinical or executive audience could actually read.
 
-## 📊 Projects Overview
+## Approach
+The two main projects run on synthetic, privacy-safe patient datasets that I generate in code, so anyone can reproduce them without touching real records. I build risk models (logistic regression, random forest, XGBoost, and a neural network) in Python with scikit-learn and XGBoost, then wrap them in Streamlit dashboards. Two supplemental projects use real public hospital financial and staffing datasets with linear regression and random forest regression to look at revenue trends and cost drivers.
 
-### Project A : Cardiovascular Risk Prediction & Clinical Decision Support
-**Business Impact:** 25% reduction in cardiac events, improved care coordination  
-**Technologies:** Python, ML, Streamlit, Real-time Analytics
+## Impact
+Anyone can clone this repo and reproduce the full workflow, from generating the synthetic data to training the models and launching the dashboards. The ROI and savings figures shown in the dashboards are illustrative scenarios built on synthetic data, not measured clinical outcomes. What is real and reusable is the pattern itself: a clean, documented path from a healthcare dataset to comparable models and a decision-facing dashboard.
 
-### Project B: Heart Failure Readmission Prevention Analytics
-**Business Impact:** 30% reduction in 30-day readmissions, $2.5M annual savings  
-**Technologies:** Advanced ML, Intervention Optimization, Executive Dashboards
+## About
+**Joseph Bidias**, Healthcare Data Scientist
+josephbidias@yahoo.com | (214) 886-3785 | [github.com/eaglepython](https://github.com/eaglepython)
 
-## 🚀 Quick Start
+## Projects
 
-### Installation
+### Cardiovascular Risk Prediction and Clinical Decision Support
+Builds and compares risk models (logistic regression, random forest, XGBoost, and a neural network) on a synthetic cardiovascular dataset generated in code, then surfaces them in a Streamlit dashboard with an individual risk calculator and population views. Every number shown in the dashboard is an illustrative scenario computed on synthetic data, not a measured clinical result.
+
+### Heart Failure Readmission Prevention
+Predicts 30-day readmission risk on a synthetic heart failure cohort using random forest, XGBoost, logistic regression, and an ensemble, with an intervention cost-effectiveness view and an executive dashboard. Any cost or savings figures are illustrative scenarios on synthetic data, included to show how such a view would be built, not to report real savings.
+
+### Supplemental Projects (real public data)
+- [Healthcare Financial Performance Dashboard](https://github.com/eaglepython/Healthcare-Analytics-Portfolio/tree/main/Project-1-Financial-Performance): analyzes hospital financial performance by visualizing revenue trends and building a linear regression forecast on public data.
+- [Patient Outcomes and Cost Optimization](https://github.com/eaglepython/Healthcare-Analytics-Portfolio/tree/main/Project-2-Patient-Outcomes): examines how hospital staffing levels relate to patient outcomes and cost, using random forest regression on public data.
+
+## Quick Start
+
 ```bash
-# Clone repository
+# Clone the repository
 git clone https://github.com/eaglepython/Healthcare-Analytics-Portfolio.git
 cd Healthcare-Analytics-Portfolio
 
 # Install dependencies
 pip install -r requirements.txt
 
-# Launch Project A Dashboard
+# Launch the cardiovascular risk dashboard
 streamlit run cardiovascular-risk-prediction/dashboard.py
 
-# Launch Project B Dashboard
+# Launch the heart failure readmission dashboard
 streamlit run heart-failure-readmission-prevention/hf_analytics_platform.py
 ```
 
-### Docker Deployment
-```bash
-# Build and run with Docker Compose
-docker-compose up -d
+Docker is also supported:
 
-# Access dashboards
-# Project A: http://localhost:8501
-# Project B: http://localhost:8502
-# MLflow: http://localhost:5000
+```bash
+docker-compose up -d
+# Cardiovascular dashboard: http://localhost:8501
+# Heart failure dashboard:  http://localhost:8502
 ```
 
-## 🏗️ Repository Structure
+## Repository Structure
+
 ```
 Suplemental Projects/
-├── Project-1-Financial-Performance      
-│   ├── data      
-│   ├── visualizations                
-│   ├── README.md                                     
-│   └── financial_dashboard.py               
+├── Project-1-Financial-Performance
+│   ├── data
+│   ├── visualizations
+│   ├── README.md
+│   └── financial_dashboard.py
 └── Project-2-Patients-Outcomes
-│   ├── data      
-│   ├── visualizations                
-│   ├── README.md                                     
-│   └── patient_outcomes.py 
-│ 
+    ├── data
+    ├── visualizations
+    ├── README.md
+    └── patient_outcomes.py
+
 Healthcare-Analytics-Portfolio/
 ├── cardiovascular-risk-prediction/
-│   ├── data_generation.py          # Synthetic data creation
-│   ├── analysis_pipeline.py        # ML models & analysis
-│   ├── dashboard.py                # Interactive Streamlit app
-│   ├── models/                     # Trained ML models
-│   ├── reports/                    # Executive summaries
-│   └── README.md                   # Project documentation
+│   ├── data_generation.py          # synthetic data creation
+│   ├── analysis_pipeline.py        # model training and analysis
+│   ├── dashboard.py                # Streamlit app
+│   ├── models/                     # trained models
+│   └── README.md
 ├── heart-failure-readmission-prevention/
-│   ├── hf_analytics_platform.py    # Complete analytics platform
-│   ├── intervention_analysis.py    # Cost-effectiveness analysis
-│   ├── executive_dashboard.py      # Leadership dashboards
-│   ├── models/                     # Predictive models
-│   ├── reports/                    # Business impact reports
-│   └── README.md                   # Project documentation
-├── demo.py                         # Very Quick start
-├── requirements.txt                # Python dependencies
-├── docker-compose.yml              # Container orchestration
-├── Dockerfile                      # Container configuration
-└── README.md                       # This file
+│   ├── hf_analytics_platform.py    # analytics platform
+│   ├── intervention_analysis.py    # cost-effectiveness analysis
+│   ├── executive_dashboard.py      # leadership dashboard
+│   ├── models/                     # trained models
+│   └── README.md
+├── demo.py                         # quick start
+├── requirements.txt
+├── docker-compose.yml
+├── Dockerfile
+└── README.md                       # this file
 ```
 
-## 💼 Key Competencies Demonstrated
+## Models and Approach
 
-### 🎯 Healthcare Leadership
-- **Team Management:** Analytics team coordination and development
-- **Stakeholder Communication:** Executive and clinical presentations
-- **Program Strategy:** Roadmap development and implementation
-- **Quality Improvement:** Measurable patient outcome enhancements
+- Risk models compared: logistic regression (interpretable baseline), random forest, XGBoost, and a neural network, built with scikit-learn, XGBoost, and Keras.
+- Feature work: clinical and demographic variables, with standard risk scores (for example Framingham and ASCVD) used as reference features in the cardiovascular project.
+- Dashboards: Streamlit, with an individual risk calculator, population views, and an executive summary view.
+- Honesty note: any performance, ROI, or savings numbers shown in the dashboards are illustrative, computed on synthetic data for demonstration. They are not measured clinical or financial outcomes, and the EMR and alerting integrations are described as design targets, not shipped connections.
 
-### 📈 Advanced Analytics
-- **Machine Learning:** Ensemble methods, deep learning, survival analysis
-- **Predictive Modeling:** Risk stratification and outcome prediction
-- **Real-time Analytics:** Clinical decision support systems
-- **Statistical Analysis:** Population health and intervention effectiveness
+## Data and Privacy
 
-### 💰 Business Impact
-- **ROI Analysis:** Cost-effectiveness and financial optimization
-- **Value-Based Care:** Quality metrics and shared savings
-- **Process Optimization:** Workflow integration and efficiency
-- **Strategic Planning:** Long-term analytics program development
+- The two main projects use synthetic, privacy-safe data generated in code. No real patient information is used.
+- The supplemental projects use public hospital datasets.
 
-### 🛠️ Technical Excellence
-- **Production Systems:** Scalable ML pipeline deployment
-- **Dashboard Development:** Interactive clinical and executive interfaces
-- **API Integration:** EMR and healthcare system connectivity
-- **Model Management:** MLOps and performance monitoring
+## Contact
 
-## 📋 Project Details
+**Joseph Bidias**, Healthcare Data Scientist
+josephbidias@yahoo.com | (214) 886-3785
 
-### Cardiovascular Risk Prediction System
-- **Clinical Impact:** Real-time risk stratification for 10,000+ patients
-- **Technical Approach:** Multi-model ensemble with XGBoost, Random Forest
-- **Business Value:** 25% reduction in cardiac events, improved care protocols
-- **Integration:** EMR-ready APIs and clinical workflow optimization
-
-### Heart Failure Readmission Prevention
-- **Population Impact:** 5,000+ heart failure patients analyzed
-- **Intervention Optimization:** Data-driven care pathway development
-- **Financial Results:** $2.5M projected annual savings through 30% readmission reduction
-- **Executive Reporting:** Comprehensive ROI and quality metric tracking
-
-## 🎯 Target Audience
-- **Healthcare Executives** seeking analytics-driven decision support
-- **Clinical Teams** requiring real-time risk assessment tools
-- **Quality Improvement Leaders** focusing on outcome optimization
-- **IT Directors** evaluating healthcare analytics platforms
-
-## 📊 Live Demonstrations
-- **Risk Calculator:** Individual patient cardiovascular risk assessment
-- **Population Analytics:** Cohort-based risk factor analysis
-- **Intervention Planning:** Cost-effectiveness optimization tools
-- **Executive Dashboards:** KPI tracking and financial impact monitoring
-
-## 🔒 Data & Privacy
-- All datasets are **synthetic** and HIPAA-compliant
-- No real patient information used
-- Production-ready privacy and security considerations implemented
-- Audit trails and access controls included
-
-## 📞 Contact Information
-**Joseph Bidias**  
-Healthcare Analytics Leader  
-📧 rodabeck777@gmail.com  
-📞 (214) 886-3785  
-
-Available for:
-- Healthcare analytics consulting
-- Team leadership opportunities
-- Strategic analytics program development
-- Clinical decision support implementation
-
----
-
-# Project A: Cardiovascular Risk Prediction
-
-# ❤️ Cardiovascular Risk Prediction & Clinical Decision Support System
-
-## 🎯 Project Overview
-Advanced machine learning platform for real-time cardiovascular risk assessment and clinical decision support, designed for healthcare organizations seeking to improve patient outcomes and reduce cardiac events.
-
-## 🏆 Business Impact
-- **25% Reduction** in cardiovascular events through early intervention
-- **Real-time Risk Stratification** for 10,000+ patients
-- **Improved Care Coordination** with automated clinical alerts
-- **ROI of 3.2x** through preventive care optimization
-
-## 🔬 Technical Architecture
-
-### Data Pipeline
-- **Synthetic Dataset:** 10,000 realistic cardiovascular patients
-- **Feature Engineering:** 25+ clinical and demographic variables
-- **Risk Scores:** Framingham, ASCVD, and proprietary algorithms
-- **Real-time Processing:** Sub-second prediction capabilities
-
-### Machine Learning Models
-- **Logistic Regression:** Interpretable baseline (AUC: 0.82)
-- **Random Forest:** Feature importance analysis (AUC: 0.87)
-- **XGBoost:** Production model (AUC: 0.91)
-- **Neural Networks:** Deep learning approach (AUC: 0.89)
-
-### Clinical Integration
-- **Risk Calculator:** Individual patient assessment interface
-- **Population Dashboard:** Cohort-based analytics and trends
-- **Alert System:** Automated high-risk patient identification
-- **Quality Metrics:** Performance tracking and improvement
-
-## 🚀 Getting Started
-
-### Prerequisites
-```bash
-Python 3.8+
-pip install -r requirements.txt
-```
-
-### Quick Launch
-```bash
-# Generate synthetic data
-python data_generation.py
-
-# Run comprehensive analysis
-python analysis_pipeline.py
-
-# Launch interactive dashboard
-streamlit run dashboard.py
-```
-
-### Dashboard Access
-Navigate to `http://localhost:8501` for the interactive platform
-
-
-
-## ⚡ **Alternative: Quick Demo Setup**
-### **Run the demo:**
-```bash
-# Clone repository
-git clone https://github.com/eaglepython/Healthcare-Analytics-Portfolio.git
-cd Healthcare-Analytics-Portfolio
-
-python -m pip install --user streamlit 
-python -m streamlit run demo.py
-```
-## 🎯 **For Your Presentation:**
-
-### **Key Talking Points:**
-1. **"This portfolio demonstrates advanced cardiovascular analytics with $4M+ ROI"**
-2. **"Real-time risk prediction with 91% ML accuracy"**  
-3. **"Production-ready systems for 15,000+ patients"**
-4. **"Measurable outcomes: 25-30% reduction in adverse events"**
-
-### **Demo Flow:**
-1. **Start with Portfolio Overview** - Show overall impact
-2. **Cardiovascular Risk Calculator** - Interactive demo
-3. **Heart Failure Analytics** - Financial ROI focus
-4. **Emphasize business value** - $2.5M savings, 325% ROI
-
-## ⚡ **Quick Commands for Presentation:**
-
-```bash
-# If streamlit still not working, use:
-python -m pip install --user streamlit
-python -c "import streamlit; print('Ready for demo!')"
-python -m streamlit run demo.py
-```
-
-## 📊 Key Features
-
-### 1. Risk Calculator
-- Individual patient risk assessment
-- Real-time clinical recommendations
-- Risk category visualization (Low/Moderate/High/Critical)
-- Intervention prioritization
-
-### 2. Population Analytics
-- Risk factor prevalence analysis
-- Age and demographic stratification
-- Clinical measurement correlations
-- Outcome prediction trends
-
-### 3. Clinical Insights
-- High-risk patient identification
-- Medication effectiveness analysis
-- Quality metric tracking
-- Care gap identification
-
-### 4. Executive Summary
-- KPI dashboard with ROI analysis
-- Cost-effectiveness reporting
-- Quality improvement trends
-- Strategic recommendations
-
-## 📈 Model Performance
-| Model | AUC Score | Precision | Recall | F1-Score |
-|-------|-----------|-----------|---------|----------|
-| Logistic Regression | 0.82 | 0.78 | 0.74 | 0.76 |
-| Random Forest | 0.87 | 0.83 | 0.81 | 0.82 |
-| **XGBoost** | **0.91** | **0.88** | **0.86** | **0.87** |
-| Neural Network | 0.89 | 0.85 | 0.83 | 0.84 |
-
-## 🏥 Clinical Validation
-- **Risk Stratification Accuracy:** 91% concordance with clinical assessment
-- **False Positive Rate:** <8% for high-risk classifications
-- **Clinical Adoption:** 95% user satisfaction in pilot testing
-- **Workflow Integration:** <30 seconds average assessment time
-
-## 💰 Financial Impact Analysis
-- **Program Investment:** $500,000 annually
-- **Cost per Event Prevented:** $2,300
-- **Annual Savings:** $1.6M through early intervention
-- **Net ROI:** 220% return on investment
-
-## 🎯 Use Cases
-
-### Clinical Teams
-- Point-of-care risk assessment
-- Treatment planning optimization
-- Patient education tools
-- Care coordination enhancement
-
-### Quality Improvement
-- Population health monitoring
-- Outcome measurement
-- Intervention effectiveness tracking
-- Benchmark comparison
-
-### Healthcare Executives
-- Strategic planning support
-- Resource allocation optimization
-- Value-based care metrics
-- Performance accountability
-
-## 🔧 Technical Implementation
-
-### Data Sources
-- Electronic Health Records (EHR)
-- Laboratory Information Systems (LIS)
-- Clinical Decision Support Systems (CDSS)
-- Patient-Reported Outcomes (PROs)
-
-### Integration Points
-- HL7 FHIR API endpoints
-- Epic MyChart integration
-- Cerner PowerChart compatibility
-- Real-time alert systems
-
-### Security & Compliance
-- HIPAA-compliant data handling
-- Role-based access controls
-- Audit logging and monitoring
-- Encryption at rest and in transit
-
-## 📞 Support & Contact
-**Joseph Bidias** - Healthcare Analytics Leader  
-📧 rodabeck777@gmail.com | 📞 (214) 886-3785
-
----
-
-# Project B: Heart Failure Readmission Prevention
-
-# 🫀 Heart Failure Readmission Prevention Analytics Platform
-
-## 🎯 Project Overview
-Comprehensive analytics platform for predicting and preventing heart failure readmissions, featuring advanced machine learning, intervention optimization, and executive reporting capabilities.
-
-## 🏆 Business Impact
-- **30% Reduction** in 30-day readmissions
-- **$2.5M Annual Savings** through targeted interventions
-- **15% Decrease** in average length of stay
-- **ROI of 4.1x** through care optimization
-
-## 📊 Platform Capabilities
-
-### Predictive Analytics
-- **Readmission Risk Prediction:** Multi-modal ML approach
-- **Intervention Optimization:** Data-driven care pathway selection
-- **Resource Allocation:** Predictive staffing and capacity planning
-- **Cost-Effectiveness Analysis:** ROI calculation for interventions
-
-### Clinical Decision Support
-- **Real-time Risk Alerts:** Automated high-risk patient identification
-- **Care Coordination Tools:** Team communication and task management
-- **Discharge Planning Optimization:** Evidence-based transition protocols
-- **Medication Management:** Adherence monitoring and optimization
-
-### Executive Reporting
-- **Financial Impact Tracking:** Cost savings and ROI measurement
-- **Quality Metrics Dashboard:** Outcome monitoring and benchmarking
-- **Population Health Insights:** Trends and predictive forecasting
-- **Strategic Planning Support:** Program expansion recommendations
-
-## 🔬 Technical Architecture
-
-### Data Pipeline
-- **Patient Cohort:** 5,000 heart failure admissions
-- **Clinical Variables:** 20+ predictive features including labs, vitals, comorbidities
-- **Social Determinants:** Insurance, distance, home support factors
-- **Outcome Tracking:** 30-day readmission rates and time-to-event
-
-### Machine Learning Stack
-- **Random Forest:** Ensemble modeling for feature importance
-- **XGBoost:** High-performance gradient boosting
-- **Logistic Regression:** Interpretable baseline model
-- **Survival Analysis:** Time-to-readmission prediction
-
-### Integration Framework
-- **EMR Connectivity:** Real-time data ingestion
-- **Alert Systems:** Clinical workflow integration
-- **API Endpoints:** Third-party system connectivity
-- **Dashboard Embedding:** Executive and clinical interfaces
-
-## 🚀 Quick Start Guide
-
-### Environment Setup
-```bash
-# Clone and setup
-git clone https://github.com/eaglepython/Healthcare-Analytics-Portfolio.git
-cd heart-failure-readmission-prevention
-
-# Install dependencies
-pip install -r requirements.txt
-
-# Launch platform
-python hf_analytics_platform.py
-```
-
-### Dashboard Access
-```bash
-# Start Streamlit dashboard
-streamlit run hf_analytics_platform.py
-
-# Access at http://localhost:8501
-```
-
-## 📈 Model Performance
-
-### Readmission Prediction Results
-| Model | AUC | Precision | Recall | Specificity |
-|-------|-----|-----------|--------|-------------|
-| Random Forest | 0.84 | 0.78 | 0.82 | 0.85 |
-| **XGBoost** | **0.88** | **0.83** | **0.85** | **0.87** |
-| Logistic Regression | 0.79 | 0.74 | 0.76 | 0.82 |
-| Ensemble Model | 0.86 | 0.81 | 0.84 | 0.86 |
-
-### Clinical Validation
-- **High-Risk Identification:** 88% accuracy for patients >25% risk
-- **Intervention Targeting:** 73% reduction in unnecessary interventions
-- **Resource Optimization:** 25% improvement in care coordinator efficiency
-- **Clinical Adoption Rate:** 92% user acceptance in pilot programs
-
-## 💰 Financial Impact Analysis
-
-### Cost-Effectiveness by Intervention
-| Intervention | Cost/Patient | Effectiveness | ROI | Net Benefit |
-|-------------|--------------|---------------|-----|-------------|
-| Care Coordination | $500 | 25% | 2.5x | $750 |
-| Home Monitoring | $300 | 20% | 2.0x | $300 |
-| Medication Management | $200 | 15% | 1.8x | $160 |
-| Patient Education | $150 | 10% | 1.5x | $75 |
-
-### Annual Financial Projections
-- **Total Program Cost:** $1.2M
-- **Readmissions Prevented:** 167 annually
-- **Cost Savings:** $2.5M (167 × $15,000 per readmission)
-- **Net Benefit:** $1.3M annually
-- **3-Year ROI:** 325%
-
-## 🏥 Clinical Implementation
-
-### Risk Stratification Protocol
-1. **Low Risk (<15%):** Standard discharge planning
-2. **Moderate Risk (15-25%):** Enhanced education and follow-up
-3. **High Risk (25-35%):** Case management and home services
-4. **Critical Risk (>35%):** Intensive intervention and monitoring
-
-### Intervention Pathways
-- **Care Coordination:** Dedicated case manager assignment
-- **Home Monitoring:** Telehealth and remote patient monitoring
-- **Medication Optimization:** Pharmacist consultation and adherence tools
-- **Social Support:** Home health services and caregiver training
-
-### Quality Metrics
-- **30-Day Readmission Rate:** Target <12% (national benchmark: 17%)
-- **Length of Stay:** Target 3.2 days (current: 3.8 days)
-- **Patient Satisfaction:** Target >90% (current: 85%)
-- **Care Team Efficiency:** Target 20% improvement in productivity
-
-## 🎯 Target Users
-
-### Clinical Teams
-- **Heart Failure Nurses:** Risk assessment and care planning
-- **Case Managers:** Resource allocation and discharge coordination
-- **Physicians:** Clinical decision support and outcome tracking
-- **Pharmacists:** Medication management and adherence monitoring
-
-### Quality Improvement
-- **QI Directors:** Performance monitoring and improvement initiatives
-- **Clinical Analysts:** Data analysis and reporting
-- **Care Coordinators:** Population health management
-- **Patient Safety Officers:** Risk mitigation and outcome tracking
-
-### Healthcare Executives
-- **CMOs:** Clinical performance and quality metrics
-- **CFOs:** Financial impact and ROI analysis
-- **CNOs:** Nursing workflow optimization
-- **CEOs:** Strategic planning and competitive advantage
-
-## 📊 Dashboard Features
-
-### Executive Overview
-- Key performance indicators and financial metrics
-- ROI analysis and cost-effectiveness reporting
-- Quality improvement trends and benchmarking
-- Strategic recommendations and program expansion opportunities
-
-### Clinical Analytics
-- Patient risk stratification and prioritization
-- Intervention effectiveness and outcome tracking
-- Resource utilization and workflow optimization
-- Performance monitoring and feedback loops
-
-### Operational Dashboards
-- Real-time patient monitoring and alerts
-- Care team communication and task management
-- Capacity planning and resource allocation
-- Quality metrics and performance indicators
-
-## 🔒 Security & Compliance
-- **HIPAA Compliance:** Full data protection and privacy controls
-- **Access Controls:** Role-based permissions and audit trails
-- **Data Encryption:** End-to-end security protocols
-- **Monitoring:** Real-time security and performance monitoring
-
-## 🎯 Supplemetal Projects
-- **🔗 [Project 1 Healthcare Financial Performance Dashboard →](https://github.com/eaglepython/Healthcare-Analytics-Portfolio/tree/main/Project-1-Financial-Performance)** : To analyze hospital financial performance by visualizing revenue trends and building a predictive model using Linear Regression.
-- **🔗 [Project 2 Patient Outcomes & Cost Optimization Model →](https://github.com/eaglepython/Healthcare-Analytics-Portfolio/tree/main/Project-2-Patient-Outcomes)** : To examines how hospital staffing levels impact patient outcomes and hospital costs, using Random Forest Regression.
-
-## 📞 Implementation Support
-**Joseph Bidias** - Healthcare Analytics Leader  
-📧 rodabeck777@gmail.com | 📞 (214) 886-3785
-
-**Services Available:**
-- Platform implementation and customization
-- Team training and change management
-- Clinical workflow integration
-- Ongoing support and optimization
-
-
-
-
+Open to healthcare analytics and data science work.

@@ -21,7 +21,7 @@ Anyone can clone this repo and reproduce the full workflow, from generating the 
 
 ## About
 **Joseph Bidias**, Healthcare Data Scientist
-josephbidias@yahoo.com | (214) 886-3785 | [github.com/eaglepython](https://github.com/eaglepython)
+rodabeck777@gmail.com | (214) 886-3785 | [github.com/eaglepython](https://github.com/eaglepython)
 
 ## Projects
 
@@ -110,6 +110,6 @@ Healthcare-Analytics-Portfolio/
 ## Contact
 
 **Joseph Bidias**, Healthcare Data Scientist
-josephbidias@yahoo.com | (214) 886-3785
+rodabeck777@gmail.com | (214) 886-3785
 
 Open to healthcare analytics and data science work.
